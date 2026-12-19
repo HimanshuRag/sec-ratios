@@ -50,6 +50,23 @@ Example output:
 }
 ```
 
+With multiple tickers, the CLI prints a side-by-side table of ratios in input
+order. A missing ratio is shown as `-`. Single-ticker output stays JSON.
+
+```bash
+sec-ratios AAPL MSFT GOOGL --user-agent "YourName you@example.com"
+```
+
+Use `--export` to write a file instead of printing a table or JSON on stdout.
+CSV has one row per ticker with ratio columns; JSON is an array of records
+containing the ticker, raw financials and ratios. Missing ratios are blank in
+CSV and `null` in JSON.
+
+```bash
+sec-ratios AAPL MSFT GOOGL --export ratios.csv --user-agent "YourName you@example.com"
+sec-ratios AAPL MSFT GOOGL --export ratios.json --user-agent "YourName you@example.com"
+```
+
 ### Python API
 
 ```python
