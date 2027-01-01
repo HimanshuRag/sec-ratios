@@ -11,8 +11,10 @@ A lightweight Python library and CLI for fetching SEC EDGAR XBRL filings (`compa
 
 ## Installation
 
+The PyPI release is not yet available. Install version 0.1.0 from the GitHub source archive:
+
 ```bash
-pip install sec-ratios
+python -m pip install https://github.com/HimanshuRag/sec-ratios/archive/refs/tags/v0.1.0.zip
 ```
 
 Or install directly from source for development:
